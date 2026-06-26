@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s http://127.0.0.1:8000/)",
+      "Bash(xargs kill -9)",
+      "Bash(uvicorn app:app --reload)",
+      "Bash(curl -s http://127.0.0.1:8000/health)"
+    ]
+  }
+}

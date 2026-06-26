@@ -1,0 +1,42 @@
+{
+  "in_scope": [
+    {
+      "question": "How is advanced HIV disease managed?",
+      "expected_source": "HIV guidelines.pdf"
+    },
+    {
+      "question": "What is the package of care for advanced HIV disease?",
+      "expected_source": "HIV guidelines.pdf"
+    },
+    {
+      "question": "What are the medical eligibility criteria for contraceptive use?",
+      "expected_source": "Medical_criteria_contraceptive .pdf"
+    },
+    {
+      "question": "What does the 1 to 4 classification scale mean for contraceptives?",
+      "expected_source": "Medical_criteria_contraceptive .pdf"
+    },
+    {
+      "question": "How are catheter-related bloodstream infections prevented?",
+      "expected_source": "bloodstream infections guidelines.pdf"
+    },
+    {
+      "question": "What causes infertility and how is it diagnosed?",
+      "expected_source": "infertility guidelines.pdf"
+    },
+    {
+      "question": "How is COVID-19 clinically managed?",
+      "expected_source": "COVID-19 guidelines.pdf"
+    },
+    {
+      "question": "What are selected practice recommendations for contraceptive use?",
+      "expected_source": "contraceptive 4th ed.pdf"
+    }
+  ],
+  "out_of_scope": [
+    { "question": "What is the treatment for a broken arm?" },
+    { "question": "How do I treat a migraine headache?" },
+    { "question": "What is the best diet for weight loss?" },
+    { "question": "How do you perform CPR?" }
+  ]
+}
